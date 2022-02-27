@@ -26,6 +26,7 @@ Le but est de concevoir et développer une application web similaire au forum [S
 * Sous-réponses/commentaires sous les questions/réponses
 * Fonctionnalité de tags/catégories à mettre lors de la création de fonction afin de pouvoir trier les thèmes des questions
 * Fonction recherche pour retrouver des questions
+* Page de Contact qui présente un formulaire mail pour contacter les développeurs
 
 ### Objectifs évolutifs
 
