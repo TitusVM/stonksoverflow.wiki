@@ -2,22 +2,22 @@
 
 ### Objectif principaux
 
-* CRUD pour les questions
+* CRUD pour les questions #4 et #5
     * Possibilité de créer, lire, modifier et supprimer des questions
     * Possibilité de créer, lire, modifier et supprimer des réponses qui appartiennent aux questions
     * On ne peut pas créer une réponse sans question associée
-* Possibilité de se logger en temps qu'utilisateur
+* Possibilité de se logger en temps qu'utilisateur #6
     * Un utilisateur peut créer, modifier et supprimer une question
     * Un utilisateur doit être unique et ne peut pas modifier ou supprimer les questions d'autres utilisateurs
-* Une question est visible pour n'importe quel utilisateur qu'il soit loggé ou non
+* Une question est visible pour n'importe quel utilisateur qu'il soit loggé ou non #7
     * Si une question a plusieurs réponses, elles sont affichées et la meilleure réponse est marquée comme "Solution" (cette dernière pourrait par exemple être affichée au début de la liste de réponses)
 
 ### Objectifs secondaires
 
-* Possibilité de rédiger les questions en format [markdown](https://daringfireball.net/projects/markdown/syntax)
+* Possibilité de rédiger les questions en format [markdown] (https://daringfireball.net/projects/markdown/syntax) #8
     * Plus facile pour poster des snippets
-* Une fonction upvote
-    * Possibilité de ":thumbsup:" ou ":thumbsdown:" une question ou une réponse
+* Une fonction upvote #9
+    * Possibilité de ":thumbsup:" ou ":thumbsdown:" une question ou une réponse 
     * Ceci pourrait affecter l'ordre dans lequel les questions/réponses sont affichées sur le site en général
     * Une réponse avec un certain nombre
 * Sous-réponses/commentaires sous les questions/réponses
