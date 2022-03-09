@@ -10,7 +10,6 @@ Le but est de concevoir et développer une application web similaire au forum [S
 
 * [Cahier des charges](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Cahier-des-Charges)
 * [Spécifications détaillées](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Sp%C3%A9cifications-d%C3%A9taill%C3%A9es)
-* [Diagramme de Gantt](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Diagramme-de-planification-de-Gantt)
 
 ## Conception
 * [Diagrammes de séquences](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Diagrammes-de-s%C3%A9quence)
