@@ -40,5 +40,9 @@ Coming soon...
 Coming soon...
 
 # Milestones
-| Milestone | What | When |
-| (M1)[/milestones/1] | Spécifications détaillés | 14.03.22 |
+|                                       Milestone                                      |              What              | When     |
+|:------------------------------------------------------------------------------------:|:------------------------------:|----------|
+| (M1)[https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/milestones/1 ] | Spécifications Détaillés       | 14.03.22 |
+| (M2)[https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/milestones/2 ] | Conception                     | 21.03.22 |
+| (M3)[https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/milestones/3 ] | Objectifs principaux atteints  | 18.04.22 |
+| (M4)[https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/milestones/4 ] | Objectifs secondaires atteints | 23.05.22 |
