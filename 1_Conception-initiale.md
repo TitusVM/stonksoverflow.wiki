@@ -13,7 +13,10 @@ Voir page [Maquettes](/maquettes)
 ![image](uploads/7b7c8f0c7ba44e438acaa2c0f1ad4898/image.png)
 
 ## Modèles de base de données
-Coming soon...
+### Entité-Association
+![image](uploads/b8f6e8f2402abca8a9de48954e3624ae/image.png)
+### Détails
+![image](uploads/1c09a0661dc1ddb02d9c7261914a9da9/image.png)
 
 ## Schéma interaction
 Coming soon...
