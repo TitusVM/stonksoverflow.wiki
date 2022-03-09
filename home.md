@@ -12,7 +12,7 @@ Le but est de concevoir et développer une application web similaire au forum [S
 * [Spécifications détaillées](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Sp%C3%A9cifications-d%C3%A9taill%C3%A9es)
 
 ## Conception
-* [Diagrammes de séquences](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Diagrammes-de-s%C3%A9quence)
+* [Diagrammes de classes](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Diagrammes-de-classes)
 * [Diagramme d'activité](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Diagramme-d'activit%C3%A9)
 * [Cas d'utilisation](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Cas-d'utilisation)
 * [Maquettes](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/wikis/Maquettes)
