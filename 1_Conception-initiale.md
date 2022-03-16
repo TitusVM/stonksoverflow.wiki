@@ -22,7 +22,10 @@ Voir page [Maquettes](/maquettes)
 Coming soon...
 
 ## Dépendances
-Coming soon...
+* PHP 7.1
+* MySQL
+* Ajax
+* HTML
 
 ## Ajax
 La partie Ajax de notre site web servira à afficher les commentaires d'une réponse ou d'une question.
