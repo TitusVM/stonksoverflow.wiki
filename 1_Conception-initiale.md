@@ -14,9 +14,8 @@ Voir page [Maquettes](/maquettes)
 
 ## Modèles de base de données
 ### Entité-Association
-![image](uploads/669e59b607f40973797186e8802ec98a/image.png)
-### MLD
-![image](uploads/a1e65f2f5d6f4d15e1c2907112c3be9d/image.png)
+![image](uploads/6527728f0e87cea3efb7f3a45f6185cd/image.png)
+### MLD![image](uploads/cb4d27c282bd1ee1fd1307e34f1a7af7/image.png)
 
 ## Schéma interaction
 Coming soon...
