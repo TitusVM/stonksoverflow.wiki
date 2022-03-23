@@ -22,13 +22,13 @@ Voir page [Maquettes](/maquettes)
 Coming soon...
 
 ## Dépendances
-* PHP 7.1
-* MySQL
+* PHP 7.1.3
+* MySQL 5.7.17
 * Ajax
 * HTML
 
 ## Ajax
-La partie Ajax de notre site web servira à afficher les commentaires d'une réponse ou d'une question.
+La partie Ajax de notre site web servira à afficher les commentaires d'une réponse ou d'une question sans devoir recharger la page. 
 
 # Milestones
 |                                       Milestone                                      |              What              | When     |
