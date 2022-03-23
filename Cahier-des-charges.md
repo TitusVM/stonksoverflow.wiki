@@ -29,3 +29,4 @@
 
 * Système de points pour gratifier les utilisateurs avec beaucoup de questions/réponses/commentaires "likées"
 * Gamification du système de points (achievements et statut d'utilisateur en fonction du nombre de points ammassés)
+* Avoir des threads de commentaires imbriqués
