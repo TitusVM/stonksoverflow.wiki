@@ -21,8 +21,8 @@ Voir page [Maquettes](/maquettes)
 Coming soon...
 
 ## Dépendances
-* PHP 7.1.3
-* MySQL 5.7.17
+* PHP 7.3.31
+* MySQL 5.0.12
 * Ajax
 * HTML
 
