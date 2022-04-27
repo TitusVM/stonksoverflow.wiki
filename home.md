@@ -12,4 +12,4 @@ Le but est de concevoir et développer une application web similaire au forum [S
 * [Rendu intermédiaire](/2_rendu-intermédiaire)
 * [Conception Finale](/3_conception-finale)
 * [Rendu Final](/4_rendu-final)
-* [Réflexions](/Reflexions)
+* [Réflexions](/Réflexions)
