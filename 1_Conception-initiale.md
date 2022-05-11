@@ -16,7 +16,7 @@ Voir page [Maquettes](/maquettes)
 ### Entité-Association
 ![image](uploads/f5e84a3caa28ca5f3aaf87da00fbd1ad/image.png)
 ### MLD
-![image](uploads/cb4d27c282bd1ee1fd1307e34f1a7af7/image.png)
+![image](uploads/98673279b3418e347e7130e85e238d54/image.png)
 
 ## Schéma interaction
 Coming soon...
