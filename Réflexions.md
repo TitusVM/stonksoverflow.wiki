@@ -7,7 +7,7 @@ seul un modérateur ou admin a la possibilité de supprimer un post ayant des r�
 
 # Edition de posts
 ## Le problème : 
-un utilisateur peut éditer un post et remplacer le contenu par du contenu indésirable ou le modifier de manière irreconnaissable.
+un utilisateur peut éditer un de ses posts et remplacer le contenu par du contenu indésirable ou le modifier de manière irreconnaissable.
 
 ## La solution : 
 la modération humaine devra se charger de vérifier les historiques de modification en cas de doutes.
