@@ -1,1 +1,2 @@
-# Autodoc utilisant DocBlock
+# Autodoc utilisant DocBlox
+La classe AnswerController est documentée utilisant des blocks de documentation et le programme DocBlox pour générer automatiquement la documentation sous forme html. Cette documentation générée peut être trouvée en suivant le lien suivant : https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/blob/main/bin/AutoDoc.zip
