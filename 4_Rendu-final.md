@@ -1,3 +1,8 @@
+# Velocity
+Lors de la phase de conception du projet, les ambitions étaient relativement hautes. Les objectifs n'ont pas pu être complètement implémentés (comme par exemple le bouton upvote ainsi que la possibilité de marquer une réponse comme solution :white_check_mark:). De plus, certaines réflexions cruciales ont été omises lors de la conception (est-ce qu'une question a besoin d'un titre?), penser à des détails comme ce dernier est très important et aurait éventuellement pu rendre la réalisation beaucoup plus simple. Il faut être plus précis lors de la conception.
+
+Si on prend en compte les remarques ci-dessus, le déroulé n'était quand-même tout sauf désagréable et stressant, on pourrait donc conclure que les prévisions et objectifs étaient plus ou moins adéquats. 
+
 # Autodoc utilisant DocBlox
 La classe AnswerController est documentée utilisant des blocks de documentation et le programme DocBlox pour générer automatiquement la documentation sous forme html. Cette documentation générée peut être trouvée en suivant le lien suivant : https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/blob/main/bin/AutoDoc.zip
 
