@@ -29,3 +29,11 @@
   'logout' => 'LoginController@logout',
   'question' => 'QuestionController@showQuestion'
 ```
+
+# Tests
+![image](uploads/3cd58c23c4fa28a7740d9d436b95b417/image.png)
+
+Voir les tests sous [le lien](https://gitlab-etu.ing.he-arc.ch/titusvit.abele/stonksoverflow/-/tree/main/mini-framework/app/tests)
+
+# Affichage mobile
+L'affichage mobile s'active lorsqu'on passe en dessous de 640 pixels de largeur.
