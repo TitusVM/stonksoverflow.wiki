@@ -40,3 +40,5 @@ L'affichage mobile s'active lorsqu'on passe en dessous de 640 pixels de largeur.
 
 # Schéma d'interaction
 ![image](uploads/7c3bbd54127bb7b6a198d5a905f2119e/image.png)
+
+# Diagrammes de classes 
