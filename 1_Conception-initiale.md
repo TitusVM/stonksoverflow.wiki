@@ -19,7 +19,7 @@ Voir page [Maquettes](/maquettes)
 ![image](uploads/98673279b3418e347e7130e85e238d54/image.png)
 
 ## Schéma interaction
-Coming soon...
+![image](uploads/a47dd38878466ac1d49e1d58de2be37f/image.png)
 
 ## Dépendances
 * PHP 7.3.31
